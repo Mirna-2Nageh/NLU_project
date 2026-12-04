@@ -1,0 +1,51 @@
+{
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "method": "QLoRA",
+  "dataset": "SROIE 2019",
+  "train_samples": 564,
+  "validation_samples": 62,
+  "available_test_samples": 347,
+  "evaluated_test_samples": 50,
+  "epochs": 3,
+  "optimizer_steps": 108,
+  "training_loss": 0.0491,
+  "training_runtime_seconds": 21968,
+  "trainable_parameters": 40370176,
+  "gpu": "Tesla T4",
+  "reported_adapter_size_mb": 173.0,
+  "baseline": {
+    "json_parse_rate": 100.0,
+    "all_field_fuzzy_match": 48.0,
+    "average_fuzzy_field_accuracy": 81.0,
+    "rouge_l": 91.65,
+    "normalized_edit_similarity": 91.41,
+    "per_field_fuzzy_accuracy": {
+      "company": 74.0,
+      "date": 84.0,
+      "address": 76.0,
+      "total": 90.0
+    }
+  },
+  "fine_tuned": {
+    "json_parse_rate": 100.0,
+    "all_field_fuzzy_match": 84.0,
+    "average_fuzzy_field_accuracy": 96.0,
+    "rouge_l": 95.98,
+    "normalized_edit_similarity": 98.33,
+    "per_field_fuzzy_accuracy": {
+      "company": 98.0,
+      "date": 100.0,
+      "address": 92.0,
+      "total": 94.0
+    }
+  },
+  "limitations": [
+    "Historical notebook outputs, not independently reproduced",
+    "Original exact_match metric used fuzzy field matching",
+    "Original JSON parse rate did not enforce strict schema validation",
+    "Training and inference prompt templates differed in the saved source",
+    "Corrected evaluation module has not been run against the trained adapter",
+    "Original adapter is not currently available locally"
+  ],
+  "per_field_source": "Original project presentation"
+}

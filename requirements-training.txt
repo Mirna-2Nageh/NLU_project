@@ -1,0 +1,17 @@
+# Candidate GPU research environment.
+# Full compatibility has not been validated.
+torch
+transformers
+peft
+trl==1.3.0
+bitsandbytes
+datasets
+accelerate
+jsonschema
+python-Levenshtein
+rouge-score
+numpy
+pandas
+matplotlib
+seaborn
+packaging
