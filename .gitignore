@@ -1,0 +1,20 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+.env
+.env.*
+data/
+dataset/
+datasets/
+artifacts/
+checkpoints/
+outputs/
+*.safetensors
+*.pt
+*.pth
+*.bin
+
+# Historical presentation retained locally
+/doc.pptx
